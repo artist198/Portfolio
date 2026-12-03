@@ -148,6 +148,6 @@ window.PORTFOLIO = {
   socials: {
     github:"https://github.com/artist198",
     linkedin:"https://www.linkedin.com/in/abhijith-a-7786613b0/",
-    email:"jithuabhith669@gmail.com"
+    email:"jithuabhijith669@gmail.com"
   }
 };
