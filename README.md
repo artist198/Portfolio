@@ -1,4 +1,4 @@
-# ABHIJITH A — CYBERSECURITY PORTFOLIO
+# ABHIJITH A PORTFOLIO
 
 ### Cybersecurity Enthusiast | VAPT | Ethical Hacking | SOC Analysis | Security Research
 
