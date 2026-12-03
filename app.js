@@ -24,10 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
     <article class="credential-item"><div><b>0${i+1}</b><strong>${c.name}</strong><small>${c.issuer} · ${c.detail}</small></div>
     ${c.verify ? `<a href="${c.verify}" target="_blank" rel="noopener">VERIFY ↗</a>` : ""}</article>`).join("");
 
-  const labGroups = document.querySelector("#lab-groups");
-  if (labGroups) labGroups.innerHTML = (data.labGroups || []).map((group,i) => `
-    <section class="lab-group reveal"><div class="lab-group-title"><span>LAB / 0${i+1}</span><h3>${group.title}</h3></div>
-    <div class="lab-items">${group.items.map(item => `<article><h4>${item[0]}</h4><p>${item[1]}</p></article>`).join("")}</div></section>`).join("");
+
 
   const platformGrid = document.querySelector("#platform-grid");
   if (platformGrid) platformGrid.innerHTML = (data.platforms || []).map(p => `
