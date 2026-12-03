@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Abhijith — cybersecurity student focused on VAPT, web security and SOC operations.">
+  <title>Abhijith — Cybersecurity Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/ScrollTrigger.min.js" defer></script>
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Abhijith home"><span class="brand-mark">A.</span><span>ABHIJITH<span class="brand-sub"> / CYBERSECURITY</span></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">MENU <span>＋</span></button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#work">WORK</a><a href="#about">ABOUT</a><a href="#skills">SKILLS</a><a href="#certificates">CERTIFICATES</a><a href="#resume">RESUME</a><a href="#labs">LABS</a>
+      <a class="nav-cta" href="#contact">LET'S TALK ↗</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-wrap">
+      <div class="eyebrow"><span class="live-dot"></span> AVAILABLE FOR INTERNSHIPS & COLLABORATIONS <span class="eyebrow-right">INDIA · 2026</span></div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">CYBERSECURITY / VAPT / SOC</p>
+          <h1>SECURE<br>THE <span class="outline-text">DIGITAL</span><br>FRONTIER<span class="period">.</span></h1>
+          <p class="hero-description">I’m Abhijith A — a BCA student focused on cybersecurity, ethical hacking and practical security engineering.</p>
+          <div class="hero-actions"><a class="button button-light" href="#work">EXPLORE MY WORK <span>↘</span></a><a class="button button-outline hero-resume-button" href="assets/resume.pdf" target="_blank" rel="noopener">PREVIEW RESUME ↗</a><a class="button button-outline social-profile-button" href="https://github.com/artist198" target="_blank" rel="noopener noreferrer">GITHUB PROFILE ↗</a><a class="button button-outline social-profile-button" href="https://www.linkedin.com/in/abhijith-a-7786613b0/" target="_blank" rel="noopener noreferrer">LINKEDIN PROFILE ↗</a></div>
+        </div>
+        <div class="hero-visual">
+          <div class="portrait-frame"><img src="assets/profile.webp" alt="Portrait of Abhijith" fetchpriority="high"><span class="portrait-tag">PROFILE / 001</span></div>
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="visual-note"><span>FOCUS AREAS</span><strong>WEB APP SECURITY<br>THREAT DETECTION<br>DIGITAL FORENSICS</strong></div>
+          <span class="hero-index">01 — 06</span>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>PORTFOLIO / 2026</span></div>
+    </section>
+
+    <section class="marquee" aria-label="Areas of interest"><div class="marquee-track"><span>OFFENSIVE SECURITY ✳ WEB APP PENTESTING ✳ SOC OPERATIONS ✳ THREAT ANALYSIS ✳ DIGITAL FORENSICS ✳&nbsp;</span><span>OFFENSIVE SECURITY ✳ WEB APP PENTESTING ✳ SOC OPERATIONS ✳ THREAT ANALYSIS ✳ DIGITAL FORENSICS ✳&nbsp;</span></div></section>
+
+    <section class="section-wrap work-section" id="work">
+      <div class="section-heading reveal"><div><p class="kicker">( 01 ) — SELECTED WORK</p><h2>PROJECTS THAT<br><span class="outline-text">MAKE AN IMPACT.</span></h2></div><p class="section-aside">Hands-on labs, security tooling and experiments. Each project is a step toward building safer systems.</p></div>
+      <div class="project-grid" id="project-grid"></div>
+      <div class="section-foot"><span>MORE CODE, NOTES & LABS</span><a href="https://github.com/artist198" target="_blank" rel="noopener">VIEW ALL ON GITHUB ↗</a></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="section-wrap about-grid">
+        <div class="about-title reveal"><p class="kicker">( 02 ) — THE PERSON BEHIND THE TERMINAL</p><h2>CURIOUS<br>BY NATURE.<br><span class="outline-text">SECURITY</span><br>BY DESIGN.</h2></div>
+        <div class="about-content reveal"><p class="big-copy">I enjoy understanding how systems work — and how they can fail.</p><p>My learning path combines Blue Team defence and Red Team assessment: finding weaknesses through structured testing, understanding logs and alerts, and documenting findings clearly. I practise with hands-on labs, CTF-style challenges and intentionally vulnerable applications. My mindset is: Learn → Practise in a lab → Document → Improve.</p><div class="stat-row"><div><strong>01</strong><span>LEARN</span></div><div><strong>02</strong><span>TEST</span></div><div><strong>03</strong><span>IMPROVE</span></div></div><a class="text-link" href="#contact">LET'S BUILD SOMETHING SECURE ↗</a></div>
+      </div>
+    </section>
+
+    <section class="section-wrap skills-section" id="skills">
+      <div class="section-heading reveal"><div><p class="kicker">( 03 ) — TOOLKIT</p><h2>TOOLS OF THE<br><span class="outline-text">TRADE.</span></h2></div><p class="section-aside">Tools I have explored through coursework, labs and project development. Proficiency grows with practice.</p></div>
+      <div class="skills-grid" id="skills-grid"></div>
+      <div class="domain-block">
+        <p class="kicker">( SECURITY DOMAINS )</p>
+        <div class="domain-grid" id="domain-grid"></div>
+      </div>
+      <div class="cert-strip"><p class="kicker">CERTIFICATIONS & TRAINING</p><div id="cert-list" class="cert-list"></div></div>
+    </section>
+
+    
+
+    <section class="certificates-section" id="certificates">
+      <div class="section-wrap">
+        <div class="section-heading reveal">
+          <div><p class="kicker">( 04 ) — CERTIFICATIONS</p><h2>PROOF OF<br><span class="outline-text">PROGRESS.</span></h2></div>
+          <p class="section-aside">A visual record of cybersecurity certifications and training. Select any certificate to view the full image, open its PDF or verify it with the issuer.</p>
+        </div>
+        <div class="certificate-gallery" id="certificate-gallery"></div>
+        <p class="certificate-note">Certificates are displayed from the documents provided. Verification links are included where an issuer verification page was supplied.</p>
+      </div>
+    </section>
+    <dialog class="certificate-modal" id="certificate-modal" aria-label="Certificate preview">
+      <div class="modal-toolbar"><span id="certificate-modal-title">CERTIFICATE PREVIEW</span><button id="certificate-modal-close" type="button" aria-label="Close certificate preview">CLOSE ✕</button></div>
+      <img id="certificate-modal-image" src="" alt="Full-size certificate preview">
+    </dialog>
+
+    <section class="resume-section" id="resume">
+      <div class="section-wrap">
+        <div class="section-heading reveal">
+          <div><p class="kicker">( 05 ) — EXPERIENCE ON PAPER</p><h2>THE FULL<br><span class="outline-text">PROFILE.</span></h2></div>
+          <p class="section-aside">View or download my latest cybersecurity resume. The preview below is generated from the supplied PDF.</p>
+        </div>
+        <div class="resume-preview-layout reveal">
+          <a class="resume-preview-image" href="assets/resume.pdf" target="_blank" rel="noopener" aria-label="Open full resume PDF">
+            <img src="assets/resume-preview.png" alt="Preview of Abhijith A's cybersecurity resume" loading="lazy">
+            <span class="resume-preview-overlay">OPEN FULL RESUME ↗</span>
+          </a>
+          <div class="resume-preview-details">
+            <p class="kicker">CURRENT RESUME / PDF</p>
+            <h3>ABHIJITH A<br><span class="outline-text">CYBERSECURITY</span></h3>
+            <p>Includes professional summary, education, technical skills, security projects, certifications, practical labs and career objective.</p>
+            <div class="resume-actions">
+              <a class="button button-light" href="assets/resume.pdf" target="_blank" rel="noopener">PREVIEW PDF ↗</a>
+              <a class="button button-outline" href="assets/resume.pdf" download="Abhijith_A_Resume.pdf">DOWNLOAD RESUME ↓</a>
+            </div>
+            <span class="resume-file-meta">PDF DOCUMENT · 1 PAGE · UPDATED VERSION</span>
+          </div>
+        </div>
+      </div>
+    </section>
+<section class="contact-section" id="contact"><div class="section-wrap contact-inner reveal"><p class="kicker">( 07 ) — OPEN CHANNEL</p><h2>HAVE A CHALLENGE?<br><span class="outline-text">LET'S TALK.</span></h2><div class="contact-bottom"><p>Interested in cybersecurity internships, projects or knowledge sharing? Reach out.</p><a class="button button-light" href="mailto:jithuabhith669@gmail.com">EMAIL ME ↗</a></div></div></section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="#top"><span class="brand-mark">A.</span><span>ABHIJITH<span class="brand-sub"> / CYBERSECURITY</span></span></a><span>BUILT WITH CURIOSITY & A LITTLE PARANOIA.</span><a href="https://www.linkedin.com/in/abhijith-a-7786613b0/" target="_blank" rel="noopener">LINKEDIN ↗</a><a href="#top">BACK TO TOP ↑</a></footer>
+</body>
+</html>
